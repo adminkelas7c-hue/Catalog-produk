@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulir laporan kendala Central Support. Buat tiket bantuan dengan mudah.">
+  <title>Buat Laporan — Central Support</title>
+  <link rel="stylesheet" href="public.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Central Support">
+      <span class="brand-mark">CS</span><span>Central Support</span>
+    </a>
+    <a class="admin-link" href="index.html">Panel admin ↗</a>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <div class="eyebrow">PUSAT BANTUAN</div>
+      <h1>Buat laporan kendala</h1>
+      <p>Ceritakan kendala yang Anda alami. Tim support akan meninjau laporan dan menindaklanjutinya.</p>
+      <div class="steps"><span>1. Isi laporan</span><i></i><span>2. Kirim</span><i></i><span>3. Simpan nomor tiket</span></div>
+    </section>
+
+    <section class="card">
+      <form id="reportForm">
+        <div class="section-heading"><span>01</span><div><h2>Informasi pelapor</h2><p>Isi kontak yang dapat dihubungi tim kami.</p></div></div>
+        <div class="grid">
+          <label>Nama lengkap <b>*</b><input name="name" autocomplete="name" required maxlength="100" placeholder="Nama Anda"></label>
+          <label>Email aktif <b>*</b><input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="nama@email.com"></label>
+          <label>Nomor WhatsApp <b>*</b><input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="08xxxxxxxxxx"></label>
+          <label>Nomor invoice / pesanan <small>(opsional)</small><input name="invoice" maxlength="80" placeholder="Contoh: INV-2026-001"></label>
+        </div>
+
+        <div class="section-heading"><span>02</span><div><h2>Detail layanan</h2><p>Bantu kami memahami layanan dan jenis kendala.</p></div></div>
+        <div class="grid">
+          <label>Layanan yang digunakan <b>*</b><select name="service" required><option value="">Pilih layanan</option><option>Pembuatan Website</option><option>Produk Digital/Template</option><option>Digital Marketing</option><option>Desain Grafis</option><option>Konsultasi</option><option>Layanan lainnya</option></select></label>
+          <label>Kategori laporan <b>*</b><select name="category" required><option value="">Pilih kategori</option><option>Pembayaran & Transaksi</option><option>Teknis & Akses</option><option>Pengerjaan & Revisi</option><option>Komunikasi & Akun</option><option>Lainnya</option></select></label>
+          <label>Prioritas <b>*</b><select name="priority" required><option value="Rendah">Rendah — pertanyaan umum</option><option value="Sedang" selected>Sedang — layanan terganggu sebagian</option><option value="Tinggi">Tinggi — layanan utama tidak dapat digunakan</option></select></label>
+          <label>URL terkait <small>(opsional)</small><input name="url" type="url" maxlength="500" placeholder="https://contoh.com/halaman"></label>
+        </div>
+
+        <div class="section-heading"><span>03</span><div><h2>Ceritakan kendala</h2><p>Berikan informasi yang jelas agar pemeriksaan lebih cepat.</p></div></div>
+        <label>Subjek laporan <b>*</b><input name="subject" required maxlength="160" placeholder="Contoh: Saya tidak bisa mengakses halaman download"></label>
+        <label>Deskripsi lengkap <b>*</b><textarea name="description" required minlength="15" maxlength="5000" rows="6" placeholder="Jelaskan apa yang terjadi, kapan mulai terjadi, dan langkah yang sudah dicoba..."></textarea><small>Minimal 15 karakter. Jangan cantumkan password, PIN, atau data rahasia.</small></label>
+        <label>Lampiran berupa tautan <small>(opsional)</small><input name="attachment" type="url" maxlength="500" placeholder="Tautan Google Drive / screenshot (pastikan akses dapat dibuka)"></label>
+
+        <div class="privacy"><strong>Privasi & persetujuan</strong><label class="check"><input type="checkbox" required><span>Saya menyatakan informasi yang dikirim benar dan mengizinkan tim Central Support menghubungi saya terkait laporan ini.</span></label></div>
+        <button class="submit" type="submit" id="submitBtn">Kirim laporan <span>→</span></button>
+        <p class="fineprint">Dengan mengirim laporan, Anda menyetujui informasi kontak digunakan untuk proses penanganan kendala.</p>
+      </form>
+
+      <section class="success hidden" id="successPanel" aria-live="polite">
+        <div class="success-icon">✓</div><div class="eyebrow">LAPORAN DIBUAT</div>
+        <h2>Terima kasih, laporan Anda sudah dicatat.</h2>
+        <p>Catat nomor tiket di bawah ini untuk referensi saat menghubungi tim support.</p>
+        <div class="ticket-number" id="ticketNumber"></div>
+        <button class="copy" id="copyTicket" type="button">Salin nomor tiket</button>
+        <p class="notice" id="storageNotice"></p>
+        <a class="back" href="index.html">Kembali ke halaman utama</a>
+      </section>
+    </section>
+
+    <footer>
+      <div>Butuh bantuan langsung? <a href="https://wa.me/message/RGJPH2MX5TP7M1" target="_blank" rel="noopener">WhatsApp Support</a> · <a href="mailto:admincentral@cssupport.my.id">Email support</a></div>
+      <small>© <span id="year"></span> Central Support</small>
+    </footer>
+  </main>
+  <script src="public.js" defer></script>
+</body>
+</html>
