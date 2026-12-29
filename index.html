@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layanan Digital</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Layanan Digital</h1>
+  <div id="akun" hidden><span id="nama"></span> <button id="keluar">Keluar</button></div>
+</header>
+<p id="pesan" role="alert"></p>
+
+<main id="auth" hidden>
+  <form id="masuk" class="kartu">
+    <h2>Masuk</h2>
+    <label>Email <input name="email" type="email" required></label>
+    <label>Kata sandi <input name="password" type="password" required></label>
+    <button>Masuk</button>
+  </form>
+  <form id="daftar" class="kartu">
+    <h2>Daftar</h2>
+    <label>Nama <input name="nama" required minlength="2"></label>
+    <label>Email <input name="email" type="email" required></label>
+    <label>Kata sandi (min. 8) <input name="password" type="password" required minlength="8"></label>
+    <button>Buat akun</button>
+  </form>
+</main>
+
+<main id="app" hidden>
+  <section id="ringkasan"></section>
+  <form id="baru" class="kartu">
+    <h2>Ajukan permohonan</h2>
+    <label>Judul <input name="judul" required minlength="3" maxlength="120"></label>
+    <label>Kategori <select name="kategori"></select></label>
+    <label>Deskripsi <textarea name="deskripsi" rows="3" required minlength="5" maxlength="2000"></textarea></label>
+    <button>Kirim</button>
+  </form>
+  <section class="kartu">
+    <h2>Laporan</h2>
+    <form id="filter">
+      <label>Dari <input type="date" name="dari"></label>
+      <label>Sampai <input type="date" name="sampai"></label>
+      <label>Status <select name="status"><option value="">Semua</option></select></label>
+      <a id="unduh" href="/api/report.csv">Unduh CSV</a>
+      <button type="button" id="cetak">Cetak / PDF</button>
+    </form>
+    <div class="gulir">
+      <table>
+        <thead><tr><th>No</th><th>Tanggal</th><th>Pemohon</th><th>Permohonan</th><th>Status</th></tr></thead>
+        <tbody id="data"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
