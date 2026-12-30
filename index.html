@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="id">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f20">
+<meta name="description" content="CloudHost — katalog layanan digital dan formulir pemesanan.">
+<meta property="og:title" content="CloudHost — Layanan Digital">
+<meta property="og:description" content="Jelajahi katalog layanan digital CloudHost dan kirim permintaan pemesanan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%233b82f6'/%3E%3Ctext x='50' y='67' font-size='58' text-anchor='middle' fill='white' font-family='Arial'%3EC%3C/text%3E%3C/svg%3E">
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CloudHost — Layanan Digital</title>
+<style>
+:root{--blue:#3b82f6;--indigo:#7c3aed;--cyan:#22d3ee;--green:#10b981;--ink:#f1f5f9;--muted:#a7b4ca;--bg:#070b16}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 Inter,system-ui,Segoe UI,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 12% 8%,#172554 0%,transparent 34%),radial-gradient(ellipse at 88% 35%,#312e81 0%,transparent 32%),linear-gradient(135deg,#050816,#0b1020 55%,#071a22)}
+a{color:inherit;text-decoration:none}input,select,textarea{color-scheme:dark}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:#080d1de8;backdrop-filter:blur(16px);border-bottom:1px solid #253252}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:22px;font-weight:900;letter-spacing:-1px;color:#233c91}.brand span{color:#06b6d4}.links{display:flex;gap:22px;align-items:center}.links a{font-weight:650;color:#c4cee2}.links a:hover{color:var(--blue)}.btn{padding:12px 18px;border-radius:999px;background:linear-gradient(110deg,var(--blue),var(--indigo));color:white;font-weight:750;box-shadow:0 9px 22px #4f46e533}.btn.green{background:linear-gradient(110deg,#10b981,#0d9488)}.btn.light{background:#263454;color:#dbeafe;box-shadow:none}.btn.small{padding:8px 13px;font-size:13px}
+.hero{padding:76px 0 54px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:-1}.hero:before{width:360px;height:360px;background:#a5b4fc66;right:-80px;top:0}.hero:after{width:220px;height:220px;background:#67e8f966;left:-80px;bottom:0}.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px}.eyebrow{display:inline-flex;padding:7px 13px;border-radius:99px;background:#1e3a8a;color:#dbeafe;font-weight:800;font-size:12px;letter-spacing:.5px}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-2.5px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{color:#b6c3d9;font-size:17px;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.visual{min-height:310px;border-radius:34px;padding:28px;background:linear-gradient(140deg,#1d4ed8,#4f46e5 65%,#0891b2);color:white;box-shadow:0 25px 60px #3b54c944;position:relative;overflow:hidden}.visual:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #ffffff45;border-radius:50%;right:-70px;bottom:-100px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff0b}.visual h2{font-size:28px;line-height:1.15;margin:20px 0 8px}.statrow{display:flex;gap:10px;margin-top:25px}.stat{background:#ffffff20;border:1px solid #ffffff35;border-radius:18px;padding:12px 14px;flex:1}.stat b{display:block;font-size:19px}.stat small{opacity:.8}.section{padding:55px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:24px}.section-head h2{font-size:30px;letter-spacing:-1px;margin:0}.section-head p{margin:4px 0;color:#a7b4ca}.pills{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.pill{padding:9px 15px;border-radius:99px;background:#121c31;color:#b7c5dd;border:1px solid #2b3b5d;font-weight:700}.pill.active{background:#253a70;color:#dbeafe;border-color:#5277d4}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.product{background:linear-gradient(145deg,#151e34,#10182b);border:1px solid #293958;border-radius:23px;padding:21px;box-shadow:0 10px 28px #253b790b;transition:.2s;position:relative}.product:hover{transform:translateY(-5px);box-shadow:0 18px 36px #253b7918}.product .ico{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,#243b79,#164e63);display:grid;place-items:center;font-size:22px}.product h3{margin:14px 0 3px;font-size:17px}.product p{margin:0;color:#a7b4ca;font-size:13px;min-height:40px}.price{font-size:20px;font-weight:900;margin:15px 0}.price small{font-size:12px;color:#a7b4ca;font-weight:600}.tag{position:absolute;right:15px;top:15px;font-size:11px;font-weight:850;border-radius:99px;padding:5px 9px;background:#fef3c7;color:#92400e}.tag.out{background:#ffe4e6;color:#be123c}.product .btn{width:100%}.notice{padding:14px 18px;background:linear-gradient(100deg,#78350f,#9a3412);color:#ffedd5;border-radius:15px;margin:18px 0;font-weight:650}.panel{background:linear-gradient(145deg,#151f35,#10182a);border:1px solid #293958;border-radius:28px;padding:28px;box-shadow:0 15px 45px #293e7d0b}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-size:13px;font-weight:800;margin:0 0 6px}.field input,.field select,.field textarea{width:100%;border:1px solid #dbe3f2;background:#0b1325;color:#e8eefb;border-color:#334666;border-radius:13px;padding:12px 13px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#818cf8;box-shadow:0 0 0 3px #818cf822}.field.full{grid-column:1/-1}.field textarea{min-height:95px;resize:vertical}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contactbox{padding:26px;border-radius:25px;background:linear-gradient(135deg,#064e3b,#0f3d3b);color:#ecfdf5}.contactbox.blue{background:linear-gradient(135deg,#1e3a8a,#312e81);color:#eff6ff}footer{padding:30px 0;color:#9aa9c3;border-top:1px solid #253252;margin-top:40px}.announcement{background:linear-gradient(90deg,#f59e0b,#fb923c);color:#422006;text-align:center;padding:8px 42px;font-weight:750;position:relative}.announcement button{position:absolute;right:12px;top:4px;background:transparent;font-size:22px;color:inherit}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#0f172a99;display:grid;place-items:center;z-index:30;padding:20px}.modal .panel{max-width:460px;width:100%}.admin{background:#0f172a;color:#e2e8f0;min-height:100vh}.admin .panel{background:#17233b;color:#e2e8f0;border-color:#263957}.admin input,.admin select,.admin textarea{background:#0f1b30;color:#e2e8f0;border-color:#334765}.admin table{width:100%;border-collapse:collapse;font-size:13px}.admin td,.admin th{padding:11px;border-bottom:1px solid #30405a;text-align:left}.admin .muted{color:#a5b4cc}.admin .btn.light{background:#273957;color:white}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.links{gap:10px}.links a:not(.btn){display:none}}@media(max-width:560px){.grid,.contactgrid,.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero{padding-top:45px}.section-head{display:block}.nav{height:64px}.brand{font-size:19px}}
+
+/* Sticky header & hover feedback */
+header, .header, .site-header, nav.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+
+/* Smooth interactive feedback */
+a, button, .btn, .card, .product-card, .nav-link, input, select, textarea {
+  transition: transform .22s ease, box-shadow .22s ease, background-color .22s ease,
+              border-color .22s ease, color .22s ease, opacity .22s ease;
+}
+button:hover, .btn:hover, a.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 24px rgba(59, 130, 246, .22);
+  filter: brightness(1.08);
+}
+.card:hover, .product-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(96, 165, 250, .55);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .24);
+}
+a:hover, .nav-link:hover {
+  color: #93c5fd;
+}
+input:hover, select:hover, textarea:hover {
+  border-color: rgba(96, 165, 250, .65);
+}
+input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Advanced UI effects: glass, grain, floating pill, snap and responsive interactions */
+:root { --glass-bg: rgba(15, 23, 42, .68); --glass-border: rgba(148, 163, 184, .20); }
+html { scroll-behavior: smooth; }
+body { position: relative; }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .075;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+body > * { position: relative; }
+header, .header, .site-header, nav.navbar, .navbar {
+  background: var(--glass-bg, rgba(8, 15, 32, .78)) !important;
+  border-bottom: 1px solid var(--glass-border);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+}
+.glass-panel, .card, .product-card, .modal, .dropdown-menu, .command-panel {
+  background: rgba(30, 41, 59, .58);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+}
+.card, .product-card { will-change: transform; }
+.card:hover, .product-card:hover { transform: translateY(-5px) scale(1.012); }
+button, .btn, a, .nav-link { -webkit-tap-highlight-color: transparent; }
+button:active, .btn:active { transform: scale(.97); }
+.dropdown { position: relative; }
+.dropdown-menu {
+  display: none; position: absolute; top: calc(100% + 10px); right: 0; min-width: 190px;
+  padding: 8px; border-radius: 16px; z-index: 1200; box-shadow: 0 18px 45px rgba(0,0,0,.32);
+}
+.dropdown.open .dropdown-menu, .dropdown:focus-within .dropdown-menu { display: grid; gap: 4px; }
+.dropdown-menu a, .dropdown-menu button { display: block; padding: 10px 12px; border-radius: 10px; text-align: left; }
+.dropdown-menu a:hover, .dropdown-menu button:hover { background: rgba(96,165,250,.14); }
+.floating-pill {
+  position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  z-index: 1100; display: flex; align-items: center; gap: 6px; padding: 8px;
+  border: 1px solid rgba(148,163,184,.28); border-radius: 999px;
+  background: rgba(15,23,42,.78); backdrop-filter: blur(22px); box-shadow: 0 12px 40px rgba(0,0,0,.34);
+}
+.floating-pill button, .floating-pill a {
+  border: 0; border-radius: 999px; padding: 10px 15px; color: #e2e8f0; background: transparent;
+  text-decoration: none; font-weight: 600; cursor: pointer;
+}
+.floating-pill .active, .floating-pill button:hover, .floating-pill a:hover { background: rgba(59,130,246,.25); color: #bfdbfe; }
+.command-overlay {
+  display: none; position: fixed; inset: 0; z-index: 2000; padding: 12vh 16px 20px;
+  background: rgba(2,6,23,.72); backdrop-filter: blur(8px);
+}
+.command-overlay.open { display: block; }
+.command-panel { max-width: 560px; margin: 0 auto; padding: 16px; border-radius: 22px; box-shadow: 0 25px 80px rgba(0,0,0,.45); }
+.command-panel input { width: 100%; box-sizing: border-box; padding: 14px; border-radius: 12px; }
+.command-results { display: grid; gap: 6px; margin-top: 10px; }
+.command-results button { text-align: left; padding: 12px; border-radius: 10px; }
+.command-results button:hover { background: rgba(59,130,246,.18); }
+.snap-section { scroll-snap-align: start; }
+@media (min-width: 700px) {
+  html { scroll-snap-type: y proximity; scroll-padding-top: 84px; }
+  main > section, main section.page-section { scroll-snap-align: start; }
+}
+@media (max-width: 640px) {
+  .floating-pill { width: calc(100% - 28px); justify-content: space-around; }
+  .floating-pill button, .floating-pill a { padding: 10px 12px; font-size: 12px; }
+}
+
+
+/* Deployment polish and accessibility */
+:focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; }
+[hidden] { display: none !important; }
+#backToTop {
+  position: fixed; right: 18px; bottom: 88px; z-index: 1050; width: 44px; height: 44px;
+  border: 1px solid rgba(148,163,184,.28); border-radius: 50%;
+  color: #e2e8f0; background: rgba(15,23,42,.82); backdrop-filter: blur(16px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.28); cursor: pointer; opacity: 0; pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+#backToTop.visible { opacity: 1; pointer-events: auto; }
+#backToTop:hover { transform: translateY(-3px); }
+#siteToast {
+  position: fixed; left: 50%; bottom: 86px; z-index: 2100; transform: translate(-50%, 12px);
+  padding: 11px 16px; border: 1px solid rgba(148,163,184,.25); border-radius: 14px;
+  color: #e2e8f0; background: rgba(15,23,42,.94); box-shadow: 0 12px 34px rgba(0,0,0,.3);
+  opacity: 0; pointer-events: none; transition: .2s ease;
+}
+#siteToast.visible { opacity: 1; transform: translate(-50%, 0); }
+
+</style></head>
+<body>
+<div id="announcement" class="announcement hidden"><span id="announceText"></span><button onclick="this.parentElement.classList.add('hidden')" aria-label="Tutup">×</button></div>
+<header><div class="wrap nav"><a class="brand" href="#beranda">CLOUD<span>HOST</span></a><nav class="links"><a href="#beranda">Beranda</a><a href="#katalog">Katalog</a><a href="#formulir">Pemesanan</a><a href="#kontak">Kontak</a><a class="btn small" href="#login-admin">Admin</a></nav></div></header>
+<main id="publicApp">
+<section class="hero" id="beranda"><div class="wrap hero-inner"><div><span class="eyebrow">☁️ DIGITAL INFRASTRUCTURE</span><h1>Hosting Masa Depan,<br><em>Sekarang Juga!</em></h1><p>Temukan layanan hosting, VPS, server, email bisnis, dan keamanan digital yang sesuai dengan kebutuhan Anda.</p><div class="hero-actions"><a class="btn" href="#katalog">Jelajahi Katalog</a><a class="btn light" href="#formulir">Konsultasi Gratis</a></div></div><div class="visual"><span class="eyebrow" style="background:#ffffff22;color:white">CLOUDHOST SERVICES</span><h2>Infrastruktur digital yang siap berkembang bersama bisnis Anda.</h2><p style="color:#e0e7ff">Performa • Keamanan • Dukungan</p><div class="statrow"><div class="stat"><b>99.9%</b><small>Target uptime*</small></div><div class="stat"><b>24/7</b><small>Form bantuan</small></div></div><small style="opacity:.7;display:block;margin-top:14px">*Target layanan, mengikuti ketentuan paket.</small></div></div></section>
+<section class="section" id="katalog"><div class="wrap"><div class="section-head"><div><h2>Pilih layanan digital</h2><p>Jelajahi paket dan kirim pemesanan langsung.</p></div><span class="eyebrow">KATALOG LAYANAN</span></div><div class="pills" id="filters"></div><div class="grid" id="products"></div></div></section>
+<section class="section" id="formulir"><div class="wrap"><div class="section-head"><div><h2>Formulir pengajuan</h2><p>Pesan layanan, konsultasi spesifikasi, atau laporkan kendala.</p></div></div><div class="panel"><form id="orderForm"><div class="formgrid">
+<div class="field"><label>Jenis pengajuan</label><select name="type"><option>Pemesanan Layanan Baru</option><option>Konsultasi Spesifikasi</option><option>Laporan Kendala/Tiket</option></select></div>
+<div class="field"><label>Nama lengkap</label><input name="name" required placeholder="Nama Anda"></div>
+<div class="field"><label>Email</label><input name="email" type="email" required placeholder="nama@email.com"></div>
+<div class="field"><label>Nomor WhatsApp</label><input name="phone" required placeholder="08xxxxxxxxxx"></div>
+<div class="field"><label>Kategori</label><select name="category" id="formCategory"></select></div>
+<div class="field"><label>Paket layanan</label><select name="product" id="formProduct"></select></div>
+<div class="field"><label>Durasi</label><select name="duration"><option>Bulanan</option><option>6 Bulan</option><option>12 Bulan</option></select></div>
+<div class="field"><label>Estimasi biaya</label><input id="estimate" readonly value="Pilih paket layanan"></div>
+<div class="field full"><label>Catatan kebutuhan / kendala</label><textarea name="notes" placeholder="Tuliskan kebutuhan Anda..."></textarea></div>
+<div class="field full"><button class="btn green" type="submit">Kirim Pengajuan</button></div></div></form><div id="orderResult" class="notice hidden"></div></div></div></section>
+<section class="section" id="kontak"><div class="wrap"><div class="section-head"><div><h2>Butuh bantuan?</h2><p>Tim kami siap menerima pertanyaan dan pengajuan Anda.</p></div></div><div class="contactgrid"><div class="contactbox"><h3>💬 WhatsApp Admin</h3><p>+62 895-3211-55104</p><a class="btn green" target="_blank" href="https://wa.me/62895321155104?text=Halo%20Admin%20CloudHost%2C%20saya%20ingin%20bertanya.">Chat WhatsApp</a></div><div class="contactbox blue"><h3>✉️ Email Support</h3><p>admincentral@cssupport.my.id</p><button class="btn" onclick="navigator.clipboard?.writeText('admincentral@cssupport.my.id').then(()=>alert('Email disalin'))">Salin email</button></div></div><p style="color:#a7b4ca;margin-top:18px">Untuk bantuan di luar jam operasional, kirim pengajuan melalui formulir. Admin akan menindaklanjuti melalui kontak yang Anda berikan.</p></div></section>
+</main>
+<section id="adminApp" class="admin hidden"><div class="wrap" style="padding-top:30px;padding-bottom:50px"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div><span class="eyebrow">COMMAND CENTER</span><h1>Dasbor Admin</h1></div><button class="btn light" onclick="logout()">Keluar</button></div><div id="adminContent"></div></div></section>
+<section id="loginPage" class="hidden" style="min-height:80vh;padding:70px 20px"><div class="panel" style="max-width:430px;margin:auto"><span class="eyebrow">ADMIN ACCESS</span><h2>Masuk ke Dasbor</h2><form id="loginForm"><div class="field"><label>Email admin</label><input name="email" type="email" value="admin@web.id" required></div><div class="field" style="margin:12px 0"><label>Password demo</label><input name="password" type="password" required placeholder="Masukkan password"></div><button class="btn" style="width:100%">Login</button></form><p style="font-size:12px;color:#64748b">Demo lokal: password awal <b>ubah-segera-2026</b>. Ganti sebelum digunakan. Login ini bukan autentikasi produksi.</p></div></section>
+<footer><div class="wrap">© 2026 CloudHost. Layanan digital untuk kebutuhan Anda. <span style="float:right"><a href="#login-admin">Admin</a></span></div></footer>
+<script>
+const defaults=[
+['Web Hosting','Cloud Hosting cPanel',45000,'/bln'],['Web Hosting','Cloud Hosting Plesk',50000,'/bln'],['Web Hosting','WordPress Hosting cPanel',50000,'/bln'],['Web Hosting','Reseller Hosting Plesk',70000,'/bln'],['Web Hosting','Reseller Hosting cPanel',100000,'/bln'],['Web Hosting','Cloud Hosting Corporate',300000,'/bln'],
+['VPS & Cloud','Cyberpanel VPS',80000,'/bln'],['VPS & Cloud','High Performance VPS',100000,'/bln'],['VPS & Cloud','Server VPS Pro',700000,'/bln'],['VPS & Cloud','Server Private WHM',749000,'/bln'],
+['Dedicated & Colocation','Dedicated Server Indonesia',2600000,'/bln'],['Dedicated & Colocation','Colocation Indonesia',3529500,'/bln'],['Dedicated & Colocation','Dedicated Server Tier 4',8000000,'/bln'],
+['Email & Kolaborasi','Google Workspace',15000,'/bln'],['Email & Kolaborasi','Microsoft 365',35000,'/bln'],
+['Keamanan & SSL','SSL Certificate Basic',120000,'/thn'],['Keamanan & SSL','SSL Certificate Plus',200000,'/thn'],['Keamanan & SSL','SSL Certificate Pro',300000,'/thn'],['Keamanan & SSL','Secure Access & Zero Trust',135135,'/bln'],
+['Lisensi & Lainnya','Lisensi Software',35000,'/bln'],['Lisensi & Lainnya','S3 Object Storage',52500,'/bln'],['Lisensi & Lainnya','AI API',100000,'sekali bayar'],['Lisensi & Lainnya','Enterprise DC Tier IV',112000,'/bln'],['Lisensi & Lainnya','LiteSpeed',272000,'/bln'],
+['Web Hosting','WordPress Hosting',0,'/bln','habis'],['VPS & Cloud','Starter Type VPS',0,'/bln','habis']
+].map((p,i)=>({id:i+1,category:p[0],name:p[1],price:p[2],unit:p[3],stock:p[4]==='habis'?'habis':'tersedia',badge:''}));
+let products=JSON.parse(localStorage.getItem('ch_products')||'null')||defaults;
+let orders=JSON.parse(localStorage.getItem('ch_orders')||'[]');
+let settings=JSON.parse(localStorage.getItem('ch_settings')||'{"maintenance":false,"announcement":false,"announceText":"📢 Selamat datang di CloudHost! Hubungi admin untuk konsultasi paket."}');
+let active='Semua';
+const money=n=>'Rp '+Number(n).toLocaleString('id-ID');
+const cats=['Semua',...new Set(products.map(p=>p.category))];
+function save(){localStorage.setItem('ch_products',JSON.stringify(products));localStorage.setItem('ch_orders',JSON.stringify(orders));localStorage.setItem('ch_settings',JSON.stringify(settings))}
+function renderFilters(){document.getElementById('filters').innerHTML=cats.map(c=>`<button class="pill ${active===c?'active':''}" onclick="active=${JSON.stringify(c)};render()">${c}</button>`).join('')}
+function render(){renderFilters();let list=products.filter(p=>active==='Semua'||p.category===active);document.getElementById('products').innerHTML=list.map(p=>`<article class="product"><span class="tag ${p.stock==='habis'?'out':''}">${p.stock==='habis'?'Stok Habis':(p.badge||'Tersedia')}</span><div class="ico">${p.category.includes('Hosting')?'☁️':p.category.includes('VPS')?'🖥️':p.category.includes('Keamanan')?'🔐':p.category.includes('Email')?'✉️':'⚙️'}</div><h3>${p.name}</h3><p>${p.category} · Layanan digital CloudHost</p><div class="price">${p.price?money(p.price):'Hubungi admin'} <small>${p.unit}</small></div><button class="btn green" ${p.stock==='habis'?'disabled style="opacity:.45"':''} onclick="choose(${p.id})">${p.stock==='habis'?'Tidak tersedia':'Pesan Sekarang'}</button></article>`).join('');fillSelects();document.getElementById('announcement').classList.toggle('hidden',!settings.announcement);document.getElementById('announceText').textContent=settings.announceText}
+function fillSelects(){let c=document.getElementById('formCategory'),old=c.value;c.innerHTML=[...new Set(products.map(p=>p.category))].map(x=>`<option>${x}</option>`).join('');if(old)c.value=old;fillProduct()}
+function fillProduct(){let c=document.getElementById('formProduct'),cat=document.getElementById('formCategory').value;let old=c.value;c.innerHTML=products.filter(p=>p.category===cat).map(p=>`<option value="${p.id}" ${p.stock==='habis'?'disabled':''}>${p.name}${p.stock==='habis'?' (Habis)':''}</option>`).join('');if([...c.options].some(o=>o.value===old))c.value=old;estimate()}
+function choose(id){let p=products.find(x=>x.id===id);document.getElementById('formCategory').value=p.category;fillProduct();document.getElementById('formProduct').value=String(id);estimate();location.hash='#formulir'}
+function estimate(){let p=products.find(x=>x.id==document.getElementById('formProduct').value);let d=document.querySelector('[name=duration]').value;let months=d==='12 Bulan'?12:d==='6 Bulan'?6:1;document.getElementById('estimate').value=p&&p.price?money(p.price*months)+' (estimasi, belum termasuk pajak/biaya lain)':'Hubungi admin untuk penawaran'}
+document.getElementById('formCategory').addEventListener('change',fillProduct);document.getElementById('formProduct').addEventListener('change',estimate);document.querySelector('[name=duration]').addEventListener('change',estimate);
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();let f=Object.fromEntries(new FormData(e.target));let p=products.find(x=>x.id==f.product);if(!p)return;let code='CH-'+new Date().getFullYear()+'-'+String(Date.now()).slice(-6);let o={code,...f,product:p.name,price:p.price,status:'Menunggu',date:new Date().toLocaleString('id-ID')};orders.unshift(o);save();let box=document.getElementById('orderResult');box.classList.remove('hidden');box.innerHTML=`Pengajuan tersimpan pada browser ini. Nomor tiket Anda: <b>${code}</b>. Simpan kode ini dan hubungi admin untuk konfirmasi.`;e.target.reset();fillSelects();});
+function route(){let admin=location.hash==='#login-admin';document.getElementById('publicApp').classList.toggle('hidden',admin||sessionStorage.ch_admin==='1');document.getElementById('loginPage').classList.toggle('hidden',!admin||sessionStorage.ch_admin==='1');document.getElementById('adminApp').classList.toggle('hidden',sessionStorage.ch_admin!=='1');if(sessionStorage.ch_admin==='1')adminRender()}
+window.addEventListener('hashchange',route);
+document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();let f=new FormData(e.target);if(f.get('email')==='admin@web.id'&&f.get('password')==='ubah-segera-2026'){sessionStorage.ch_admin='1';route()}else alert('Email atau password tidak cocok')});
+function logout(){sessionStorage.removeItem('ch_admin');location.hash='#beranda';route()}
+function adminRender(){let pending=orders.filter(o=>o.status!=='Selesai'&&o.status!=='Dibatalkan').length;document.getElementById('adminContent').innerHTML=`<div class="grid" style="margin:25px 0"><div class="panel"><small class="muted">Total pengajuan</small><h2>${orders.length}</h2></div><div class="panel"><small class="muted">Perlu ditangani</small><h2>${pending}</h2></div><div class="panel"><small class="muted">Jumlah produk</small><h2>${products.length}</h2></div></div>
+<div class="panel" style="margin-bottom:18px"><h2>Pengaturan website</h2><label><input type="checkbox" id="maint" ${settings.maintenance?'checked':''}> Mode maintenance (simulasi lokal)</label><p><label><input type="checkbox" id="ann" ${settings.announcement?'checked':''}> Tampilkan announcement bar</label></p><div class="field"><label>Isi pengumuman</label><input id="annText" value="${settings.announceText.replaceAll('"','&quot;')}"></div><button class="btn" style="margin-top:12px" onclick="saveSettings()">Simpan pengaturan</button></div>
+<div class="panel" style="margin-bottom:18px"><h2>Kelola katalog</h2><div class="formgrid"><div class="field"><label>Produk</label><select id="editProduct">${products.map(p=>`<option value="${p.id}">${p.name}</option>`).join('')}</select></div><div class="field"><label>Harga (angka)</label><input id="editPrice" type="number" min="0"></div><div class="field"><label>Status stok</label><select id="editStock"><option value="tersedia">Tersedia</option><option value="habis">Stok habis</option></select></div><div class="field"><label>Badge</label><input id="editBadge" placeholder="Best Seller / Promo"></div></div><button class="btn" style="margin-top:12px" onclick="saveProduct()">Simpan perubahan produk</button><p class="muted">Perubahan hanya tersimpan pada browser ini.</p></div>
+<div class="panel"><h2>Pesanan & tiket</h2><div style="overflow:auto"><table><thead><tr><th>Kode</th><th>Pelanggan</th><th>Paket</th><th>Status</th><th>Ubah status</th></tr></thead><tbody>${orders.map((o,i)=>`<tr><td>${o.code}</td><td>${o.name}<br><small>${o.phone}</small></td><td>${o.product}</td><td>${o.status}</td><td><select onchange="setStatus(${i},this.value)">${['Menunggu','Diproses','Menunggu Pembayaran','Selesai','Dibatalkan'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')||'<tr><td colspan="5">Belum ada pengajuan.</td></tr>'}</tbody></table></div><button class="btn light" style="margin-top:16px" onclick="exportData()">Ekspor backup JSON</button></div>`;document.getElementById('editProduct').addEventListener('change',loadProduct);loadProduct()}
+function loadProduct(){let p=products.find(x=>x.id==document.getElementById('editProduct').value);document.getElementById('editPrice').value=p.price;document.getElementById('editStock').value=p.stock;document.getElementById('editBadge').value=p.badge||''}
+function saveProduct(){let p=products.find(x=>x.id==document.getElementById('editProduct').value);p.price=Number(document.getElementById('editPrice').value);p.stock=document.getElementById('editStock').value;p.badge=document.getElementById('editBadge').value;save();render();adminRender();alert('Produk diperbarui di browser ini.')}
+function setStatus(i,s){orders[i].status=s;save();adminRender()}
+function saveSettings(){settings.maintenance=document.getElementById('maint').checked;settings.announcement=document.getElementById('ann').checked;settings.announceText=document.getElementById('annText').value;save();render();alert('Pengaturan tersimpan di browser ini.')}
+function exportData(){let blob=new Blob([JSON.stringify({products,orders,settings},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cloudhost-backup.json';a.click();URL.revokeObjectURL(a.href)}
+render();route();
+</script>
+<!-- Quick navigation dropdown -->
+<div class="dropdown" id="quickMenu" style="position:fixed;top:14px;right:16px;z-index:1300;">
+  <button type="button" id="quickMenuBtn" aria-haspopup="true" aria-expanded="false"
+    style="border:1px solid rgba(148,163,184,.28);border-radius:999px;padding:10px 14px;background:rgba(15,23,42,.72);color:#e2e8f0;backdrop-filter:blur(16px);">
+    ☰ Menu
+  </button>
+  <div class="dropdown-menu" aria-label="Menu cepat">
+    <a href="#home">Beranda</a><a href="#catalog">Katalog</a><a href="#order">Formulir</a><a href="#contact">Kontak</a>
+    <button type="button" id="openCommandFromMenu">⌘ Cari menu</button>
+  </div>
+</div>
+
+<!-- Floating bottom navigation pill -->
+<nav class="floating-pill" aria-label="Navigasi cepat">
+  <a href="#home">⌂ Home</a>
+  <a href="#catalog" class="active">▦ Katalog</a>
+  <a href="#order">＋ Pesan</a>
+  <button type="button" id="openCommand">⌘</button>
+</nav>
+
+<!-- Command palette -->
+<div class="command-overlay" id="commandOverlay" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="command-panel">
+    <input id="commandInput" type="search" placeholder="Cari halaman atau aksi… (Esc untuk tutup)" autocomplete="off">
+    <div class="command-results" id="commandResults">
+      <button type="button" data-go="#home">Beranda</button>
+      <button type="button" data-go="#catalog">Buka katalog</button>
+      <button type="button" data-go="#order">Buka formulir pemesanan</button>
+      <button type="button" data-go="#contact">Kontak</button>
+    </div>
+    <small style="display:block;margin-top:10px;opacity:.65;">Tekan Ctrl/⌘ + K untuk membuka pencarian cepat.</small>
+  </div>
+</div>
+
+
+<script>
+(() => {
+  const menu = document.getElementById('quickMenu');
+  const menuBtn = document.getElementById('quickMenuBtn');
+  const overlay = document.getElementById('commandOverlay');
+  const input = document.getElementById('commandInput');
+  const results = document.getElementById('commandResults');
+  const openCommand = () => { overlay?.classList.add('open'); if (input) { input.value=''; input.focus(); filterCommands(''); } };
+  const closeCommand = () => overlay?.classList.remove('open');
+  menuBtn?.addEventListener('click', () => {
+    const opened = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(opened));
+  });
+  document.getElementById('openCommand')?.addEventListener('click', openCommand);
+  document.getElementById('openCommandFromMenu')?.addEventListener('click', openCommand);
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openCommand(); }
+    if (e.key === 'Escape') { closeCommand(); menu?.classList.remove('open'); }
+  });
+  overlay?.addEventListener('click', e => { if (e.target === overlay) closeCommand(); });
+  function filterCommands(query) {
+    const q = query.toLowerCase();
+    results?.querySelectorAll('button').forEach(b => b.hidden = !b.textContent.toLowerCase().includes(q));
+  }
+  input?.addEventListener('input', () => filterCommands(input.value));
+  results?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-go]');
+    if (!btn) return;
+    document.querySelector(btn.dataset.go)?.scrollIntoView({behavior:'smooth',block:'start'});
+    closeCommand();
+  });
+
+  // Pull-to-refresh gesture: reload only after a deliberate downward pull at page top.
+  let startY = 0, tracking = false;
+  document.addEventListener('touchstart', e => {
+    if (window.scrollY === 0 && e.touches.length === 1) { startY = e.touches[0].clientY; tracking = true; }
+  }, {passive:true});
+  document.addEventListener('touchend', e => {
+    if (!tracking) return;
+    const distance = e.changedTouches[0].clientY - startY;
+    if (distance > 115 && window.scrollY === 0) window.location.reload();
+    tracking = false;
+  }, {passive:true});
+})();
+</script>
+
+
+<button id="backToTop" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+<div id="siteToast" role="status" aria-live="polite"></div>
+
+
+<script>
+(() => {
+  const topButton = document.getElementById('backToTop');
+  const toast = document.getElementById('siteToast');
+  let toastTimer;
+  const showToast = message => {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('visible'), 2600);
+  };
+  const updateTopButton = () => topButton?.classList.toggle('visible', window.scrollY > 420);
+  window.addEventListener('scroll', updateTopButton, {passive:true});
+  updateTopButton();
+  topButton?.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  // Friendly feedback for invalid or incomplete order forms; preserve existing submit behavior.
+  document.querySelectorAll('form').forEach(form => {
+    form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault();
+        form.reportValidity();
+        showToast('Periksa kembali kolom yang wajib diisi.');
+      }
+    });
+  });
+
+  // Mark the active floating navigation item while scrolling.
+  const navLinks = [...document.querySelectorAll('.floating-pill a[href^="#"]')];
+  const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, {rootMargin:'-25% 0px -60% 0px'});
+    sections.forEach(section => observer.observe(section));
+  }
+
+  // Avoid accidental reload while a user is scrolling normally on mobile.
+  // Pull-to-refresh remains intentionally available only at the very top.
+})();
+</script>
+
+</body></html>
